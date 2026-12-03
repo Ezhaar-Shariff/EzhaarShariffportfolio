@@ -1,0 +1,38 @@
+@use 'tokens' as *;
+
+@mixin respond-above($bp) {
+  @media (min-width: $bp) {
+    @content;
+  }
+}
+
+@mixin respond-below($bp) {
+  @media (max-width: ($bp - 1px)) {
+    @content;
+  }
+}
+
+@mixin focus-ring {
+  outline: 2px solid var(--color-signal);
+  outline-offset: 3px;
+}
+
+@mixin sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@mixin hairline-top {
+  border-top: 1px solid var(--border-hairline);
+}
+
+@mixin hairline-bottom {
+  border-bottom: 1px solid var(--border-hairline);
+}

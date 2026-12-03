@@ -1,0 +1,44 @@
+// ==========================================================================
+// DESIGN TOKENS — BEYOND THE DATA (Human. Data. Intelligence.)
+// ==========================================================================
+
+$color-void: #08090B;
+$color-graphite: #14161A;
+$color-carbon: #292C32;
+$color-silver: #B0B3B8;
+$color-bone: #F1F0EB;
+$color-signal: #FF6333;
+$color-ice: #ADCFE3;
+
+$font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+$font-body: 'Inter', system-ui, -apple-system, sans-serif;
+$font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+
+$bp-sm: 480px;
+$bp-md: 768px;
+$bp-lg: 1024px;
+$bp-xl: 1360px;
+
+:root {
+  --color-void: #{$color-void};
+  --color-graphite: #{$color-graphite};
+  --color-carbon: #{$color-carbon};
+  --color-silver: #{$color-silver};
+  --color-bone: #{$color-bone};
+  --color-signal: #{$color-signal};
+  --color-ice: #{$color-ice};
+
+  --border-hairline: rgba(176, 179, 184, 0.16);
+  --border-strong: rgba(241, 240, 235, 0.28);
+  --surface-elevated: rgba(20, 22, 26, 0.82);
+
+  --font-display: #{$font-display};
+  --font-body: #{$font-body};
+  --font-mono: #{$font-mono};
+
+  --gutter: clamp(1.125rem, 3.5vw, 3.25rem);
+  --section-py: clamp(4.5rem, 9vw, 8.5rem);
+  --nav-height: 4.75rem;
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --scroll-progress: 0;
+}

@@ -1,0 +1,103 @@
+@use '../abstracts/tokens' as *;
+@use '../abstracts/mixins' as *;
+
+.case-study {
+  padding-top: calc(var(--nav-height) + clamp(1.5rem, 4vw, 3rem));
+  padding-bottom: var(--section-py);
+}
+
+.breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 1.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-silver);
+
+  a:hover {
+    color: var(--color-signal);
+  }
+}
+
+.case-hero {
+  display: grid;
+  gap: 1.25rem;
+  padding: clamp(1.5rem, 3vw, 2.5rem);
+  margin-bottom: 1.25rem;
+}
+
+.case-meta-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+
+  @include respond-above($bp-md) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.case-meta-cell {
+  padding: 1.25rem 1.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+
+  span {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--color-signal);
+  }
+}
+
+.case-sections {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.case-block {
+  display: grid;
+  gap: 0.75rem;
+  padding: clamp(1.35rem, 2.8vw, 2rem);
+}
+
+.case-highlights {
+  display: grid;
+  gap: 0.65rem;
+
+  li {
+    position: relative;
+    padding-left: 1.25rem;
+    color: var(--color-silver);
+
+    &::before {
+      content: '+';
+      position: absolute;
+      left: 0;
+      color: var(--color-signal);
+      font-family: var(--font-mono);
+    }
+  }
+}
+
+.not-found {
+  min-height: 82svh;
+  display: grid;
+  place-items: center;
+  padding-top: var(--nav-height);
+  text-align: center;
+
+  &__box {
+    max-width: 36rem;
+    padding: 2.5rem;
+    display: grid;
+    gap: 1.25rem;
+    justify-items: center;
+  }
+}

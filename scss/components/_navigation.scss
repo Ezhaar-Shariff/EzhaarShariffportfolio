@@ -1,0 +1,385 @@
+@use '../abstracts/tokens' as *;
+@use '../abstracts/mixins' as *;
+
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 400;
+  padding: clamp(0.65rem, 1.4vw, 1rem) var(--gutter);
+  transition: padding 0.4s var(--ease-editorial);
+
+  &.is-scrolled {
+    padding-top: 0.45rem;
+
+    .site-nav {
+      background: linear-gradient(
+        152deg,
+        rgba(20, 22, 27, 0.72) 0%,
+        rgba(8, 9, 11, 0.84) 100%
+      );
+      border-color: rgba(173, 207, 227, 0.28);
+      box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.22),
+        0 18px 48px rgba(0, 0, 0, 0.56);
+    }
+  }
+}
+
+.site-nav {
+  width: min(100%, 84rem);
+  margin-inline: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.85rem;
+  padding: 0.48rem 0.65rem 0.48rem 1.25rem;
+  border-radius: 999px;
+  transform-origin: center top;
+  transition:
+    background 0.35s ease,
+    border-color 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.nav-identity {
+  font-family: var(--font-display);
+  font-size: clamp(0.95rem, 1.1vw, 1.075rem);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--color-bone);
+  white-space: nowrap;
+  transition: color 0.2s ease, transform 0.25s var(--ease-editorial);
+
+  &:hover {
+    color: var(--color-ice);
+    transform: translateX(2px);
+  }
+}
+
+.nav-menu {
+  position: relative;
+  display: none;
+  align-items: center;
+  gap: 0.15rem;
+  padding: 0.2rem;
+
+  @include respond-above($bp-lg) {
+    display: flex;
+  }
+
+  a {
+    position: relative;
+    z-index: 2;
+    font-family: var(--font-body);
+    font-size: 0.84rem;
+    font-weight: 500;
+    color: var(--color-silver);
+    padding: 0.42rem 0.8rem;
+    border-radius: 999px;
+    transition: color 0.25s ease;
+
+    &::after {
+      content: '';
+      position: absolute;
+      left: 0.85rem;
+      right: 0.85rem;
+      bottom: 0.24rem;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--color-silver), transparent);
+      opacity: 0;
+      transform: scaleX(0.4);
+      transition: opacity 0.25s ease, transform 0.3s var(--ease-editorial);
+    }
+
+    &:hover,
+    &.is-active {
+      color: var(--color-bone);
+    }
+
+    &:hover::after {
+      opacity: 0.7;
+      transform: scaleX(1);
+    }
+  }
+}
+
+/* Venom-inspired SVG Gooey Metaball Liquid Layer */
+.nav-liquid-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  filter: url(#liquid-goo);
+}
+
+.nav-liquid-blob {
+  position: absolute;
+  top: 0.2rem;
+  bottom: 0.2rem;
+  left: 0;
+  width: 0;
+  border-radius: 999px;
+  opacity: 0;
+  will-change: transform, width, opacity;
+
+  &.is-ready {
+    opacity: 1;
+  }
+}
+
+.nav-liquid-blob--leader {
+  background: linear-gradient(135deg, rgba(255, 99, 51, 0.34), rgba(173, 207, 227, 0.2));
+  border: 1px solid rgba(255, 99, 51, 0.65);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.26);
+}
+
+.nav-liquid-blob--tail {
+  background: linear-gradient(135deg, rgba(255, 99, 51, 0.24), rgba(41, 44, 50, 0.75));
+}
+
+.nav-liquid-blob--hover {
+  top: 0.35rem;
+  bottom: 0.35rem;
+  width: 1.85rem;
+  background: rgba(173, 207, 227, 0.24);
+  opacity: 0;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.nav-cta {
+  display: none;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.48rem 1rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 99, 51, 0.55);
+  background: rgba(255, 99, 51, 0.14);
+  font-family: var(--font-mono);
+  font-size: 0.73rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-bone);
+  transition: background 0.25s ease, border-color 0.25s ease, color 0.25s ease;
+
+  @include respond-above($bp-md) {
+    display: inline-flex;
+  }
+
+  &:hover {
+    background: var(--color-signal);
+    border-color: var(--color-signal);
+    color: var(--color-void);
+  }
+}
+
+/* Precision-cut 44x44 Crystal Hamburger Control */
+.nav-hamburger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 999px;
+  color: var(--color-bone);
+  transition: border-color 0.25s ease, transform 0.2s ease;
+
+  @include respond-above($bp-lg) {
+    display: none;
+  }
+
+  &:hover {
+    border-color: rgba(255, 99, 51, 0.65);
+  }
+
+  &:active {
+    transform: scale(0.94);
+  }
+}
+
+.ham-box {
+  position: relative;
+  width: 1.15rem;
+  height: 0.8rem;
+  display: block;
+}
+
+.ham-line {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 1.75px;
+  border-radius: 2px;
+  background-color: var(--color-bone);
+  transform-origin: center center;
+}
+
+.ham-line--top {
+  top: 0;
+}
+
+.ham-line--mid {
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.ham-line--bot {
+  bottom: 0;
+}
+
+.nav-hamburger.is-open {
+  .ham-line--top {
+    top: 50%;
+    transform: translateY(-50%) rotate(45deg);
+    background-color: var(--color-signal);
+  }
+
+  .ham-line--mid {
+    opacity: 0;
+    transform: translateY(-50%) scaleX(0);
+  }
+
+  .ham-line--bot {
+    bottom: auto;
+    top: 50%;
+    transform: translateY(-50%) rotate(-45deg);
+    background-color: var(--color-signal);
+  }
+}
+
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  z-index: 450;
+  pointer-events: none;
+
+  &__bar {
+    height: 100%;
+    width: 100%;
+    background: linear-gradient(90deg, var(--color-signal), var(--color-ice));
+    transform-origin: left center;
+    transform: scaleX(var(--scroll-progress, 0));
+  }
+}
+
+/* Liquid Smoked-Crystal Mobile Menu Overlay */
+.mobile-drawer {
+  position: fixed;
+  inset: 0;
+  z-index: 500;
+  background: linear-gradient(155deg, rgba(16, 18, 23, 0.92), rgba(8, 9, 11, 0.96));
+  backdrop-filter: blur(26px) saturate(160%);
+  -webkit-backdrop-filter: blur(26px) saturate(160%);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: max(1.35rem, env(safe-area-inset-top)) var(--gutter) max(2rem, env(safe-area-inset-bottom));
+  clip-path: circle(0% at 92% 4.5%);
+  visibility: hidden;
+  pointer-events: none;
+  overflow-y: auto;
+
+  &.is-open {
+    visibility: visible;
+    pointer-events: auto;
+  }
+
+  &__top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  &__links {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-block: 1.5rem;
+
+    a {
+      font-family: var(--font-display);
+      font-size: clamp(1.35rem, 5vw, 2rem);
+      font-weight: 600;
+      color: var(--color-bone);
+      display: inline-flex;
+      align-items: baseline;
+      gap: 0.85rem;
+      padding-block: 0.45rem;
+      border-bottom: 1px solid rgba(173, 207, 227, 0.12);
+
+      span {
+        font-family: var(--font-mono);
+        font-size: 0.72rem;
+        color: var(--color-signal);
+      }
+    }
+  }
+
+  &__footer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.85rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border-hairline);
+  }
+}
+
+/* Crystal Scroll-To-Top Floating Control with SVG Progress Ring */
+.back-to-top {
+  position: fixed;
+  right: clamp(1rem, 2.5vw, 1.75rem);
+  bottom: max(1.25rem, env(safe-area-inset-bottom));
+  z-index: 380;
+  width: 2.85rem;
+  height: 2.85rem;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-bone);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(14px);
+  transition: opacity 0.3s ease, visibility 0.3s ease, transform 0.35s var(--ease-editorial), border-color 0.2s ease;
+
+  &.is-visible {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  &:hover {
+    border-color: var(--color-signal);
+    color: var(--color-signal);
+  }
+
+  &__ring {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    transform: rotate(-90deg);
+    pointer-events: none;
+
+    circle {
+      fill: none;
+      stroke: rgba(173, 207, 227, 0.14);
+      stroke-width: 1.5;
+    }
+
+    .back-to-top__progress {
+      stroke: var(--color-signal);
+      stroke-dasharray: 125.66;
+      stroke-dashoffset: calc(125.66 * (1 - var(--scroll-progress, 0)));
+    }
+  }
+}

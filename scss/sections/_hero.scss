@@ -1,0 +1,204 @@
+@use '../abstracts/tokens' as *;
+@use '../abstracts/mixins' as *;
+
+.hero {
+  position: relative;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding-top: calc(var(--nav-height) + clamp(0.65rem, 1.5vw, 1.25rem));
+  padding-bottom: clamp(1.25rem, 2.8vw, 2.25rem);
+  overflow: hidden;
+}
+
+.hero__meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.65rem 1.5rem;
+}
+
+.hero__stage {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: center;
+  gap: clamp(0.9rem, 2vw, 1.5rem);
+  margin-block: clamp(0.65rem, 1.4vw, 1.15rem);
+
+  @include respond-above($bp-lg) {
+    grid-template-columns: 15.5rem 1fr 15.5rem;
+  }
+}
+
+.hero__rail-left,
+.hero__rail-right {
+  padding: 1rem 1.15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.hero__rail-left {
+  order: 2;
+
+  @include respond-above($bp-lg) {
+    order: 1;
+  }
+}
+
+.hero__rail-right {
+  display: none;
+  align-items: flex-end;
+  text-align: right;
+  order: 3;
+
+  @include respond-above($bp-lg) {
+    display: flex;
+  }
+}
+
+.hero__plus {
+  font-family: var(--font-mono);
+  font-size: 0.95rem;
+  color: var(--color-signal);
+  line-height: 1;
+}
+
+.hero__disciplines {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-silver);
+}
+
+.hero__portrait-center {
+  order: 1;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  @include respond-above($bp-lg) {
+    order: 2;
+  }
+}
+
+.hero__editorial {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.55rem;
+}
+
+.hero__headline-stage {
+  position: relative;
+  width: min(100%, 58rem);
+  padding-block: 0.2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  @include respond-below(640px) {
+    min-height: clamp(8.2rem, 42vw, 10rem);
+    margin-block: 0.5rem;
+  }
+}
+
+.hero__headline {
+  white-space: nowrap;
+  font-size: clamp(2.15rem, 6.2vw, 6.25rem);
+  transition: opacity 0.45s ease;
+
+  @include respond-below(640px) {
+    white-space: normal;
+    max-width: 7.5ch;
+    font-size: clamp(2.85rem, 13vw, 3.6rem);
+    line-height: 0.94;
+  }
+
+  .hero__surname {
+    color: var(--color-ice);
+    font-style: italic;
+  }
+
+  /* Keep semantic <h1> in DOM for screen readers/SEO while WebGL 3D Mesh Typography takes over */
+  .has-webgl-text & {
+    opacity: 0;
+  }
+}
+
+.hero__crystal-card {
+  width: min(100%, 52rem);
+  margin-inline: auto;
+  padding: clamp(1rem, 2.2vw, 1.55rem) clamp(1.25rem, 2.6vw, 2rem);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.75rem;
+}
+
+.hero__kicker {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--color-ice);
+  min-height: 1.3em;
+}
+
+.typewriter-cursor {
+  color: var(--color-signal);
+  font-weight: 700;
+  animation: cursorBlink 0.9s steps(2, start) infinite;
+}
+
+@keyframes cursorBlink {
+  to {
+    visibility: hidden;
+  }
+}
+
+.hero__statement {
+  max-width: 48ch;
+  font-size: clamp(0.95rem, 1.1vw, 1.125rem);
+  color: var(--color-silver);
+  line-height: 1.55;
+}
+
+.hero__ctas {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.75rem 1.15rem;
+  margin-top: 0.35rem;
+}
+
+.quality-pill {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-silver);
+  border: 1px solid rgba(173, 207, 227, 0.22);
+  background: rgba(255, 255, 255, 0.03);
+  padding: 0.45rem 0.9rem;
+  border-radius: 999px;
+  transition: border-color 0.2s ease, color 0.2s ease;
+
+  &:hover {
+    border-color: var(--color-ice);
+    color: var(--color-ice);
+  }
+}

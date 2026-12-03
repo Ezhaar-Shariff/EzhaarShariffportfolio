@@ -1,0 +1,48 @@
+@use '../abstracts/tokens' as *;
+@use '../abstracts/mixins' as *;
+
+.mindset-layout {
+  display: grid;
+  gap: clamp(1.5rem, 3vw, 2.5rem);
+  align-items: start;
+
+  @include respond-above($bp-lg) {
+    grid-template-columns: 1fr auto;
+  }
+}
+
+.mindset-panel {
+  padding: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+.mindset-pillars {
+  display: grid;
+  gap: 0.9rem;
+  margin-top: 1.5rem;
+}
+
+.mindset-pillar {
+  display: grid;
+  gap: 0.5rem 1.25rem;
+  padding: 1.15rem 1.25rem;
+
+  @include respond-above($bp-md) {
+    grid-template-columns: 3.75rem 1fr;
+    align-items: baseline;
+  }
+
+  &__num {
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    color: var(--color-signal);
+    letter-spacing: 0.12em;
+  }
+
+  &__title {
+    font-family: var(--font-display);
+    font-size: clamp(1.1rem, 1.4vw, 1.35rem);
+    font-weight: 600;
+    color: var(--color-bone);
+    margin-bottom: 0.35rem;
+  }
+}
