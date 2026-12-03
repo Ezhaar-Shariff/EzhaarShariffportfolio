@@ -1,0 +1,25 @@
+# Standard Search Engines
+User-agent: *
+Allow: /
+Disallow: /scripts/
+Disallow: /scss/
+Disallow: /assets/portraits/sources/
+
+# AI Search & Citation Assistants (Discovery Allowed)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+# Model Training Crawlers (Restricted by default)
+User-agent: GPTBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+Sitemap: https://ezhaar-shariff.github.io/EzhaarShariffportfolio/sitemap.xml

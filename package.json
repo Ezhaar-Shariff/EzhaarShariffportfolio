@@ -1,0 +1,42 @@
+{
+  "name": "ezhaar-shariff-portfolio",
+  "version": "2.0.0",
+  "description": "BEYOND THE DATA — Human. Data. Intelligence. Immersive personal portfolio for Ezhaar Shariff built with HTML5, modular SCSS, Vanilla ES6+ Modules, GSAP, Three.js, GLSL, and Lenis.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "prepare:vendor": "node scripts/prepare-vendor.js",
+    "optimize:images": "node scripts/optimize-images.js",
+    "generate:content": "node scripts/generate-pages.js",
+    "sass:build": "sass scss/main.scss css/main.css --style=compressed --no-source-map",
+    "sass:dev": "sass scss/main.scss css/main.css --embed-sources",
+    "sass:watch": "sass scss/main.scss css/main.css --watch --embed-sources",
+    "dev": "http-server . -p 4173 -c-1 --cors",
+    "preview": "http-server dist -p 4174 -c-1 --cors",
+    "lint": "eslint js scripts",
+    "format:check": "prettier --check \"js/**/*.js\" \"scripts/**/*.js\" \"scss/**/*.scss\"",
+    "build": "node scripts/prepare-production.js",
+    "test": "node tests/validate-site.js",
+    "test:browser": "node tests/browser-e2e.js"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-mono": "^5.2.5",
+    "@fontsource/inter": "^5.2.5",
+    "@fontsource/space-grotesk": "^5.2.5",
+    "animejs": "^4.0.0",
+    "gsap": "^3.13.0",
+    "lenis": "^1.3.3",
+    "motion": "^12.0.0",
+    "three": "^0.175.0"
+  },
+  "devDependencies": {
+    "axe-core": "^4.10.3",
+    "eslint": "^9.24.0",
+    "http-server": "^14.1.1",
+    "playwright-core": "^1.51.1",
+    "prettier": "^3.5.3",
+    "sass": "^1.86.0",
+    "sharp": "^0.33.5",
+    "terser": "^5.39.0"
+  }
+}

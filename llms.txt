@@ -1,0 +1,24 @@
+# Ezhaar Shariff
+
+> BEYOND THE DATA — Human. Data. Intelligence.. MCA Graduate in Data Science (AI/ML) and Google Data Analytics Certified professional with hands-on experience in exploratory data analysis, predictive modeling, Power BI dashboards, and end-to-end web application development.
+
+## Core Identity
+- Name: Ezhaar Shariff
+- Location: Bangalore, Karnataka, India
+- Roles: Data Analyst, Full-Stack Developer, AI / ML Practitioner
+- Email: ezhaarshariff2004@gmail.com
+- LinkedIn: https://www.linkedin.com/in/ezhaarshariff/
+- GitHub: https://github.com/Ezhaar-Shariff
+- Resume: https://ezhaar-shariff.github.io/EzhaarShariffportfolio/Resumeezhaar.pdf
+
+## Portfolio Pages
+- [Main Portfolio](https://ezhaar-shariff.github.io/EzhaarShariffportfolio/)
+- [Structured Markdown Profile](https://ezhaar-shariff.github.io/EzhaarShariffportfolio/markdown/profile.md)
+- [Full Machine-Readable Dossier](https://ezhaar-shariff.github.io/EzhaarShariffportfolio/llms-full.txt)
+
+## Project Case Studies
+- [Customer Shopping Behavior Analysis](https://ezhaar-shariff.github.io/EzhaarShariffportfolio/projects/customer-shopping-behavior-analysis.html) — Data Analytics & Python ([Markdown](https://ezhaar-shariff.github.io/EzhaarShariffportfolio/markdown/projects/customer-shopping-behavior-analysis.md))
+- [CRM Donor Analytics Dashboard](https://ezhaar-shariff.github.io/EzhaarShariffportfolio/projects/crm-donor-analytics-dashboard.html) — Business Intelligence & Power BI ([Markdown](https://ezhaar-shariff.github.io/EzhaarShariffportfolio/markdown/projects/crm-donor-analytics-dashboard.md))
+- [ChefBot AI — Intelligent Recipe Recommendation System](https://ezhaar-shariff.github.io/EzhaarShariffportfolio/projects/chefbot-ai-recipe-recommendation.html) — AI / ML & Full-Stack Web App ([Markdown](https://ezhaar-shariff.github.io/EzhaarShariffportfolio/markdown/projects/chefbot-ai-recipe-recommendation.md))
+- [Fashion Zone E-Commerce](https://ezhaar-shariff.github.io/EzhaarShariffportfolio/projects/fashion-zone-ecommerce.html) — Full-Stack Web Development ([Markdown](https://ezhaar-shariff.github.io/EzhaarShariffportfolio/markdown/projects/fashion-zone-ecommerce.md))
+- [Hotel Booking Management System](https://ezhaar-shariff.github.io/EzhaarShariffportfolio/projects/hotel-booking-management-system.html) — Full-Stack Web App ([Markdown](https://ezhaar-shariff.github.io/EzhaarShariffportfolio/markdown/projects/hotel-booking-management-system.md))
