@@ -1,0 +1,35 @@
+[
+  {
+    "id": "edu-01",
+    "degree": "Master of Computer Applications (MCA) — Data Science (AI/ML)",
+    "institution": "Presidency College",
+    "university": "Bangalore City University",
+    "location": "Bangalore",
+    "period": "2024 – 2026",
+    "score": "77.5%",
+    "logo": "presidency-university-logo.webp",
+    "highlight": "Specialized in Data Science, Machine Learning, and Full-Stack Development — delivering end-to-end Python analytics, interactive Power BI dashboards, and the ChefBot AI recommendation platform."
+  },
+  {
+    "id": "edu-02",
+    "degree": "Bachelor of Computer Applications (BCA)",
+    "institution": "The Oxford College of Science",
+    "university": "Bangalore University",
+    "location": "Bangalore",
+    "period": "2021 – 2024",
+    "score": "8.01 CGPA",
+    "logo": "Theoxfordcollegescience.jpg",
+    "highlight": "Completed core computer science training across Python, Java, PHP, SQL, and relational database design, while completing an applied Machine Learning internship and full-stack web projects."
+  },
+  {
+    "id": "edu-03",
+    "degree": "12th (2nd PUC)",
+    "institution": "Surana College",
+    "university": "Pre-University Board",
+    "location": "Bangalore",
+    "period": "2019 – 2021",
+    "score": "78.89%",
+    "logo": "surana college.jpeg",
+    "highlight": "Built a strong quantitative and analytical foundation supporting higher studies in computer applications, statistics, and data science."
+  }
+]

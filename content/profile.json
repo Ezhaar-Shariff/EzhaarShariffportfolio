@@ -1,0 +1,420 @@
+{
+  "name": "Ezhaar Shariff",
+  "firstName": "Ezhaar",
+  "lastName": "Shariff",
+  "theme": {
+    "title": "BEYOND THE DATA",
+    "subtitle": "Human. Data. Intelligence.",
+    "tagline": "Data Analyst, AI/ML Practitioner, and Full-Stack Developer turning raw data and ideas into practical, human-centered systems."
+  },
+  "location": {
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "country": "India",
+    "label": "BANGALORE, INDIA"
+  },
+  "roles": [
+    "Data Analyst",
+    "Full-Stack Developer",
+    "AI / ML Practitioner"
+  ],
+  "headline": "Turning raw data and code into human-centered intelligence.",
+  "summary": "MCA Graduate in Data Science (AI/ML) and Google Data Analytics Certified professional with hands-on experience in exploratory data analysis, predictive modeling, Power BI dashboards, and end-to-end web application development.",
+  "biography": [
+    "I'm an MCA graduate specializing in Data Science (AI/ML) from Presidency College, Bangalore, with a BCA from The Oxford College of Science. My work lives at the intersection of analytical reasoning and full-stack software engineering.",
+    "As a Google Data Analytics Professional Certificate holder, I use Python, SQL, Excel, Power BI, Tableau, Pandas, and NumPy to clean messy datasets, uncover behavioural patterns, and translate KPIs into clear, decision-ready dashboards.",
+    "Beyond analysis, I build complete web applications using Python, Flask, PHP, JavaScript, HTML5, CSS3, MySQL, and PostgreSQL — from AI-powered recipe recommendation engines to full-stack e-commerce and reservation systems."
+  ],
+  "mindset": {
+    "eyebrow": "03 / MINDSET",
+    "title": "Structure before execution.",
+    "lead": "Every problem begins by framing the human and business question before writing code or training a model.",
+    "pillars": [
+      {
+        "index": "01",
+        "title": "Problem Framing & Data Quality",
+        "description": "Validating raw transactional and CRM data, handling missing values and outliers, and establishing clean schemas before analysis."
+      },
+      {
+        "index": "02",
+        "title": "Decision-Focused Analytics",
+        "description": "Connecting exploratory statistics, segmentation, and Power BI / Tableau storytelling directly to stakeholder decisions and KPIs."
+      },
+      {
+        "index": "03",
+        "title": "Full-Stack Product Execution",
+        "description": "Bridging analytical models and relational databases with responsive, accessible web interfaces using Flask, PHP, and modern JavaScript."
+      }
+    ]
+  },
+  "stats": [
+    {
+      "value": "05",
+      "label": "End-to-End Projects"
+    },
+    {
+      "value": "01",
+      "label": "ML Industry Internship"
+    },
+    {
+      "value": "11",
+      "label": "Verified Certifications"
+    }
+  ],
+  "capabilities": [
+    {
+      "category": "Data Analytics & Business Intelligence",
+      "index": "01",
+      "items": [
+        "Python (Pandas, NumPy, Matplotlib)",
+        "SQL & Relational Data Retrieval",
+        "Power BI, DAX & Power Query",
+        "Tableau & Microsoft Excel",
+        "Data Cleaning & Wrangling",
+        "Exploratory Data Analysis (EDA)",
+        "KPI & Metrics Management",
+        "Stakeholder Reporting & Data Storytelling"
+      ]
+    },
+    {
+      "category": "Machine Learning & AI",
+      "index": "02",
+      "items": [
+        "scikit-learn & Predictive Modeling",
+        "Linear Regression & Model Evaluation (MSE, R²)",
+        "TF-IDF & Cosine Similarity Recommendations",
+        "Convolutional Neural Networks (Python / Keras)",
+        "Feature Selection & Outlier Analysis",
+        "Prompt Engineering & Generative AI Workflows"
+      ]
+    },
+    {
+      "category": "Full-Stack Engineering & Databases",
+      "index": "03",
+      "items": [
+        "Python & Flask",
+        "PHP & Server-Side Sessions",
+        "JavaScript (ES6+), HTML5 & CSS3",
+        "Bootstrap & Responsive UI Design",
+        "MySQL & PostgreSQL",
+        "Normalized Relational Schema Design",
+        "Authentication & CRUD Architectures"
+      ]
+    },
+    {
+      "category": "Business & Tooling Foundations",
+      "index": "04",
+      "items": [
+        "Business Requirements Analysis",
+        "Customer & Market Insights",
+        "Agile Project Management & Scrum",
+        "Git & GitHub Version Control",
+        "VS Code, PyCharm & Google Colab",
+        "XAMPP Local Stack"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "name": "Python",
+      "category": "languages",
+      "categoryLabel": "Languages & Web",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg",
+      "localIcon": "./assets/icons/skills/python.svg"
+    },
+    {
+      "name": "SQL",
+      "category": "languages",
+      "categoryLabel": "Languages & Web",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg",
+      "localIcon": "./assets/icons/skills/sql.svg"
+    },
+    {
+      "name": "Java",
+      "category": "languages",
+      "categoryLabel": "Languages & Web",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg",
+      "localIcon": "./assets/icons/skills/java.svg"
+    },
+    {
+      "name": "PHP",
+      "category": "languages",
+      "categoryLabel": "Languages & Web",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg",
+      "localIcon": "./assets/icons/skills/php.svg"
+    },
+    {
+      "name": "JavaScript (ES6+)",
+      "category": "languages",
+      "categoryLabel": "Languages & Web",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg",
+      "localIcon": "./assets/icons/skills/javascript-es6.svg"
+    },
+    {
+      "name": "HTML5",
+      "category": "languages",
+      "categoryLabel": "Languages & Web",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg",
+      "localIcon": "./assets/icons/skills/html5.svg"
+    },
+    {
+      "name": "CSS3 / SCSS",
+      "category": "languages",
+      "categoryLabel": "Languages & Web",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg",
+      "localIcon": "./assets/icons/skills/css3-scss.svg"
+    },
+    {
+      "name": "Bootstrap 5",
+      "category": "languages",
+      "categoryLabel": "Languages & Web",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg",
+      "localIcon": "./assets/icons/skills/bootstrap-5.svg"
+    },
+    {
+      "name": "Flask",
+      "category": "languages",
+      "categoryLabel": "Languages & Web",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flask/flask-original.svg",
+      "invertDark": true,
+      "localIcon": "./assets/icons/skills/flask.svg"
+    },
+    {
+      "name": "Jinja2",
+      "category": "languages",
+      "categoryLabel": "Languages & Web",
+      "icon": "https://cdn.simpleicons.org/jinja/F1F0EB",
+      "localIcon": "./assets/icons/skills/jinja2.svg"
+    },
+    {
+      "name": "Pandas",
+      "category": "data",
+      "categoryLabel": "Data & BI",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg",
+      "invertDark": true,
+      "localIcon": "./assets/icons/skills/pandas.svg"
+    },
+    {
+      "name": "NumPy",
+      "category": "data",
+      "categoryLabel": "Data & BI",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg",
+      "localIcon": "./assets/icons/skills/numpy.svg"
+    },
+    {
+      "name": "Matplotlib",
+      "category": "data",
+      "categoryLabel": "Data & BI",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg",
+      "localIcon": "./assets/icons/skills/matplotlib.svg"
+    },
+    {
+      "name": "Power BI",
+      "category": "data",
+      "categoryLabel": "Data & BI",
+      "icon": "https://img.icons8.com/color/96/power-bi.png",
+      "localIcon": "./assets/icons/skills/power-bi.png"
+    },
+    {
+      "name": "DAX & Power Query",
+      "category": "data",
+      "categoryLabel": "Data & BI",
+      "icon": "https://img.icons8.com/color/96/combo-chart--v1.png",
+      "localIcon": "./assets/icons/skills/dax-power-query.png"
+    },
+    {
+      "name": "Tableau",
+      "category": "data",
+      "categoryLabel": "Data & BI",
+      "icon": "https://cdn.worldvectorlogo.com/logos/tableau-software.svg",
+      "localIcon": "./assets/icons/skills/tableau.svg"
+    },
+    {
+      "name": "Microsoft Excel",
+      "category": "data",
+      "categoryLabel": "Data & BI",
+      "icon": "https://img.icons8.com/color/96/microsoft-excel-2019.png",
+      "localIcon": "./assets/icons/skills/microsoft-excel.png"
+    },
+    {
+      "name": "Exploratory Data Analysis (EDA)",
+      "category": "data",
+      "categoryLabel": "Data & BI",
+      "icon": "https://img.icons8.com/color/96/analytics.png",
+      "localIcon": "./assets/icons/skills/exploratory-data-analysis-eda.png"
+    },
+    {
+      "name": "Data Cleaning & Wrangling",
+      "category": "data",
+      "categoryLabel": "Data & BI",
+      "icon": "https://img.icons8.com/color/96/data-configuration.png",
+      "localIcon": "./assets/icons/skills/data-cleaning-wrangling.png"
+    },
+    {
+      "name": "Statistical Analysis",
+      "category": "data",
+      "categoryLabel": "Data & BI",
+      "icon": "https://img.icons8.com/color/96/normal-distribution-histogram.png",
+      "localIcon": "./assets/icons/skills/statistical-analysis.png"
+    },
+    {
+      "name": "KPI & Metrics Management",
+      "category": "data",
+      "categoryLabel": "Data & BI",
+      "icon": "https://img.icons8.com/color/96/speedometer.png",
+      "localIcon": "./assets/icons/skills/kpi-metrics-management.png"
+    },
+    {
+      "name": "Dashboard Development",
+      "category": "data",
+      "categoryLabel": "Data & BI",
+      "icon": "https://img.icons8.com/color/96/dashboard-layout.png",
+      "localIcon": "./assets/icons/skills/dashboard-development.png"
+    },
+    {
+      "name": "scikit-learn",
+      "category": "ai",
+      "categoryLabel": "AI & ML",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg",
+      "localIcon": "./assets/icons/skills/scikit-learn.svg"
+    },
+    {
+      "name": "Machine Learning",
+      "category": "ai",
+      "categoryLabel": "AI & ML",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg",
+      "localIcon": "./assets/icons/skills/machine-learning.svg"
+    },
+    {
+      "name": "Linear Regression",
+      "category": "ai",
+      "categoryLabel": "AI & ML",
+      "icon": "https://img.icons8.com/color/96/scatter-plot.png",
+      "localIcon": "./assets/icons/skills/linear-regression.png"
+    },
+    {
+      "name": "Model Evaluation (MSE, R²)",
+      "category": "ai",
+      "categoryLabel": "AI & ML",
+      "icon": "https://img.icons8.com/color/96/accuracy.png",
+      "localIcon": "./assets/icons/skills/model-evaluation-mse-r.png"
+    },
+    {
+      "name": "CNNs (Python / Keras)",
+      "category": "ai",
+      "categoryLabel": "AI & ML",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/keras/keras-original.svg",
+      "localIcon": "./assets/icons/skills/cnns-python-keras.svg"
+    },
+    {
+      "name": "TF-IDF & Cosine Similarity",
+      "category": "ai",
+      "categoryLabel": "AI & ML",
+      "icon": "https://img.icons8.com/color/96/mind-map.png",
+      "localIcon": "./assets/icons/skills/tf-idf-cosine-similarity.png"
+    },
+    {
+      "name": "Artificial Intelligence",
+      "category": "ai",
+      "categoryLabel": "AI & ML",
+      "icon": "https://img.icons8.com/color/96/artificial-intelligence.png",
+      "localIcon": "./assets/icons/skills/artificial-intelligence.png"
+    },
+    {
+      "name": "Prompt Engineering & Gen AI",
+      "category": "ai",
+      "categoryLabel": "AI & ML",
+      "icon": "https://img.icons8.com/color/96/chatgpt.png",
+      "localIcon": "./assets/icons/skills/prompt-engineering-gen-ai.png"
+    },
+    {
+      "name": "MySQL",
+      "category": "tools",
+      "categoryLabel": "Databases & Tools",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg",
+      "localIcon": "./assets/icons/skills/mysql.svg"
+    },
+    {
+      "name": "PostgreSQL",
+      "category": "tools",
+      "categoryLabel": "Databases & Tools",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg",
+      "localIcon": "./assets/icons/skills/postgresql.svg"
+    },
+    {
+      "name": "Relational Database Design",
+      "category": "tools",
+      "categoryLabel": "Databases & Tools",
+      "icon": "https://img.icons8.com/color/96/database.png",
+      "localIcon": "./assets/icons/skills/relational-database-design.png"
+    },
+    {
+      "name": "Git",
+      "category": "tools",
+      "categoryLabel": "Databases & Tools",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg",
+      "localIcon": "./assets/icons/skills/git.svg"
+    },
+    {
+      "name": "GitHub",
+      "category": "tools",
+      "categoryLabel": "Databases & Tools",
+      "icon": "https://cdn.simpleicons.org/github/F1F0EB",
+      "localIcon": "./assets/icons/skills/github.svg"
+    },
+    {
+      "name": "VS Code",
+      "category": "tools",
+      "categoryLabel": "Databases & Tools",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg",
+      "localIcon": "./assets/icons/skills/vs-code.svg"
+    },
+    {
+      "name": "PyCharm",
+      "category": "tools",
+      "categoryLabel": "Databases & Tools",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pycharm/pycharm-original.svg",
+      "localIcon": "./assets/icons/skills/pycharm.svg"
+    },
+    {
+      "name": "Google Colab",
+      "category": "tools",
+      "categoryLabel": "Databases & Tools",
+      "icon": "https://cdn.simpleicons.org/googlecolab/F9AB00",
+      "localIcon": "./assets/icons/skills/google-colab.svg"
+    },
+    {
+      "name": "XAMPP",
+      "category": "tools",
+      "categoryLabel": "Databases & Tools",
+      "icon": "https://cdn.simpleicons.org/xampp/FB7A24",
+      "localIcon": "./assets/icons/skills/xampp.svg"
+    },
+    {
+      "name": "UI/UX Design",
+      "category": "tools",
+      "categoryLabel": "Databases & Tools",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg",
+      "localIcon": "./assets/icons/skills/ui-ux-design.svg"
+    },
+    {
+      "name": "Agile & Scrum",
+      "category": "tools",
+      "categoryLabel": "Databases & Tools",
+      "icon": "https://img.icons8.com/color/96/sprint-iteration.png",
+      "localIcon": "./assets/icons/skills/agile-scrum.png"
+    }
+  ],
+  "contact": {
+    "email": "ezhaarshariff2004@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/ezhaarshariff/",
+    "github": "https://github.com/Ezhaar-Shariff",
+    "resumeFile": "Resumeezhaar.pdf",
+    "availability": "Open to entry-level opportunities across Data Analytics, Business Intelligence, Data Science / AI-ML, and Full-Stack Development."
+  },
+  "seo": {
+    "siteUrl": "https://ezhaar-shariff.github.io/EzhaarShariffportfolio",
+    "title": "Ezhaar Shariff — BEYOND THE DATA | Data Analyst, AI/ML & Full-Stack Developer",
+    "description": "Personal portfolio of Ezhaar Shariff, MCA Data Science (AI/ML) graduate, Google Data Analytics certified analyst, and full-stack developer based in Bangalore, India."
+  }
+}

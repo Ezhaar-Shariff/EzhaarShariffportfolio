@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CRM Donor Analytics Dashboard — Ezhaar Shariff</title>
+  <meta name="description" content="Built an interactive donor CRM intelligence dashboard in Power BI Desktop combining executive KPIs, state rankings, engagement-donation correlation, and dynamic cross-filtering." />
+  <link rel="canonical" href="https://ezhaar-shariff.github.io/EzhaarShariffportfolio/projects/crm-donor-analytics-dashboard.html" />
+  <meta name="theme-color" content="#08090B" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="CRM Donor Analytics Dashboard — Ezhaar Shariff" />
+  <meta property="og:description" content="Built an interactive donor CRM intelligence dashboard in Power BI Desktop combining executive KPIs, state rankings, engagement-donation correlation, and dynamic cross-filtering." />
+  <meta property="og:url" content="https://ezhaar-shariff.github.io/EzhaarShariffportfolio/projects/crm-donor-analytics-dashboard.html" />
+  <meta property="og:image" content="https://ezhaar-shariff.github.io/EzhaarShariffportfolio/assets/images/og-cover.jpg" />
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+  <link rel="preload" href="../assets/fonts/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="../css/main.css" />
+  <script type="importmap">
+{
+  "imports": {
+    "gsap": "../vendor/gsap/index.js",
+    "gsap/ScrollTrigger": "../vendor/gsap/ScrollTrigger.js",
+    "gsap/SplitText": "../vendor/gsap/SplitText.js",
+    "three": "../vendor/three/three.module.min.js",
+    "lenis": "../vendor/lenis/lenis.mjs",
+    "animejs": "../vendor/anime/anime.esm.min.js",
+    "motion": "../vendor/motion/motion.mjs"
+  }
+}
+</script>
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Portfolio",
+          "item": "https://ezhaar-shariff.github.io/EzhaarShariffportfolio/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Selected Work",
+          "item": "https://ezhaar-shariff.github.io/EzhaarShariffportfolio/#work"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "CRM Donor Analytics Dashboard",
+          "item": "https://ezhaar-shariff.github.io/EzhaarShariffportfolio/projects/crm-donor-analytics-dashboard.html"
+        }
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "CRM Donor Analytics Dashboard",
+      "description": "Built an interactive donor CRM intelligence dashboard in Power BI Desktop combining executive KPIs, state rankings, engagement-donation correlation, and dynamic cross-filtering.",
+      "url": "https://ezhaar-shariff.github.io/EzhaarShariffportfolio/projects/crm-donor-analytics-dashboard.html",
+      "author": {
+        "@type": "Person",
+        "name": "Ezhaar Shariff",
+        "url": "https://ezhaar-shariff.github.io/EzhaarShariffportfolio/"
+      },
+      "keywords": "Power BI, Excel, Power Query, DAX, Kaggle Dataset"
+    }
+  ]
+}</script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="webgl-stage" id="webglStage" aria-hidden="true"></div>
+  <header class="site-header" id="siteHeader">
+  <!-- SVG Gooey Metaball Filter for Venom-inspired liquid symbiote indicator -->
+  <svg class="sr-only" width="0" height="0" aria-hidden="true">
+    <defs>
+      <filter id="liquid-goo">
+        <feGaussianBlur in="SourceGraphic" stdDeviation="6.5" result="blur" />
+        <feColorMatrix in="blur" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 22 -9" result="goo" />
+        <feComposite in="SourceGraphic" in2="goo" operator="atop" />
+      </filter>
+    </defs>
+  </svg>
+
+  <nav class="site-nav crystal-surface" id="siteNav" aria-label="Primary Navigation">
+    <a class="nav-identity" href="../index.html#identity">Ezhaar Shariff</a>
+    <ul class="nav-menu" id="navMenu">
+      <li class="nav-liquid-layer" aria-hidden="true">
+        <span class="nav-liquid-blob nav-liquid-blob--tail" id="navLiquidTail"></span>
+        <span class="nav-liquid-blob nav-liquid-blob--leader" id="navLiquidLeader"></span>
+        <span class="nav-liquid-blob nav-liquid-blob--hover" id="navLiquidHover"></span>
+      </li>
+      <li><a href="../index.html#origin" data-nav="origin">Origin</a></li>
+      <li><a href="../index.html#capabilities" data-nav="capabilities">Capabilities</a></li>
+      <li><a href="../index.html#skills" data-nav="skills">Skills</a></li>
+      <li><a href="../index.html#work" data-nav="work" class="is-active">Work</a></li>
+      <li><a href="../index.html#internship" data-nav="internship">Internship</a></li>
+      <li><a href="../index.html#education" data-nav="education">Education</a></li>
+      <li><a href="../index.html#contact" data-nav="contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a class="nav-cta magnetic-btn" href="../index.html#contact"><span class="btn-label">Let's talk</span> <span class="arrow-glyph" aria-hidden="true">&#8599;</span></a>
+      <button type="button" class="nav-hamburger crystal-surface" id="navToggle" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Toggle navigation menu">
+        <span class="ham-box" aria-hidden="true">
+          <span class="ham-line ham-line--top"></span>
+          <span class="ham-line ham-line--mid"></span>
+          <span class="ham-line ham-line--bot"></span>
+        </span>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<div class="scroll-progress" aria-hidden="true"><div class="scroll-progress__bar"></div></div>
+
+<div class="mobile-drawer" id="mobileDrawer" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+  <div class="mobile-drawer__top">
+    <span class="t-meta">NAVIGATION // BEYOND THE DATA</span>
+    <button type="button" class="nav-hamburger crystal-surface is-open" id="navClose" aria-label="Close navigation menu">
+      <span class="ham-box" aria-hidden="true">
+        <span class="ham-line ham-line--top"></span>
+        <span class="ham-line ham-line--bot"></span>
+      </span>
+    </button>
+  </div>
+  <nav class="mobile-drawer__links" aria-label="Mobile links">
+    <a href="../index.html#identity"><span>01</span> Identity</a>
+    <a href="../index.html#origin"><span>02</span> Origin</a>
+    <a href="../index.html#capabilities"><span>04</span> Capabilities</a>
+    <a href="../index.html#skills"><span>05</span> Technical Skills</a>
+    <a href="../index.html#work"><span>06</span> Selected Work</a>
+    <a href="../index.html#internship"><span>07</span> Internship</a>
+    <a href="../index.html#education"><span>08</span> Education &amp; Certifications</a>
+    <a href="../index.html#contact"><span>09</span> Contact</a>
+  </nav>
+  <div class="mobile-drawer__footer">
+    <a class="btn-primary magnetic-btn" href="../Resumeezhaar.pdf" download><span class="btn-label">Resume PDF</span></a>
+    <a class="btn-outline magnetic-btn" href="mailto:ezhaarshariff2004@gmail.com"><span class="btn-label">ezhaarshariff2004@gmail.com</span></a>
+  </div>
+</div>
+
+<button type="button" class="back-to-top crystal-surface magnetic-btn" id="backToTop" aria-label="Scroll back to top">
+  <svg class="back-to-top__ring" viewBox="0 0 44 44" aria-hidden="true">
+    <circle cx="22" cy="22" r="20" />
+    <circle class="back-to-top__progress" cx="22" cy="22" r="20" />
+  </svg>
+  <span class="arrow-glyph" aria-hidden="true">&#8593;</span>
+</button>
+
+  <main class="site-main case-study" id="main-content">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="../index.html#work">Selected Work</a>
+        <span aria-hidden="true">/</span>
+        <span class="accent-signal">[02] CRM Donor Analytics — Power BI</span>
+      </nav>
+
+      <header class="case-hero crystal-surface crystal-card">
+        <span class="t-eyebrow">CASE STUDY 02 &middot; Business Intelligence &amp; Power BI</span>
+        <h1 class="t-chapter">CRM Donor Analytics Dashboard</h1>
+        <p class="t-lead" style="max-width:62ch">Built an interactive donor CRM intelligence dashboard in Power BI Desktop combining executive KPIs, state rankings, engagement-donation correlation, and dynamic cross-filtering.</p>
+        <div class="closing-actions">
+          <a class="btn-outline" href="https://github.com/Ezhaar-Shariff/CRM-Donor-Analytics-Dashboard-Power-BI" target="_blank" rel="noopener noreferrer">View Source on GitHub &#8599;</a>
+          <a class="btn-outline" href="https://drive.google.com/file/d/1sVN2m7wOxbLXXTgD5We9kmXmbjAyl9cV/view?usp=sharing" target="_blank" rel="noopener noreferrer">View Presentation &#8599;</a>
+          <a class="btn-text-arrow" href="../markdown/projects/crm-donor-analytics-dashboard.md">Markdown Version <span class="arrow-glyph" aria-hidden="true">&#8599;</span></a>
+        </div>
+      </header>
+
+      <div class="case-meta-grid">
+        <div class="case-meta-cell crystal-surface crystal-card">
+          <span>Timeframe</span>
+          <p class="t-body">May 2026 – Jun 2026</p>
+        </div>
+        <div class="case-meta-cell crystal-surface crystal-card">
+          <span>Role</span>
+          <p class="t-body">BI Developer &amp; Data Analyst — executed Power Query ETL, DAX KPI modeling, visual hierarchy design, and interactive slicer architecture.</p>
+        </div>
+        <div class="case-meta-cell crystal-surface crystal-card">
+          <span>Technology Stack</span>
+          <div class="project-band__stack">
+            <span class="pill-tag">Power BI</span><span class="pill-tag">Excel</span><span class="pill-tag">Power Query</span><span class="pill-tag">DAX</span><span class="pill-tag">Kaggle Dataset</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="case-sections">
+        <section class="case-block crystal-surface crystal-card">
+          <h2 class="t-subheading">01 // Problem Statement</h2>
+          <p class="t-body">Non-profit and CRM teams need a unified, drillable view of donor contributions, regional concentration, and event participation impact rather than static spreadsheet exports.</p>
+        </section>
+
+        <section class="case-block crystal-surface crystal-card">
+          <h2 class="t-subheading">02 // Objective</h2>
+          <p class="t-body">Transform raw Kaggle CRM donor records via Excel and Power Query into a self-service Power BI dashboard highlighting top-performing regions and engagement drivers.</p>
+        </section>
+
+        <section class="case-block crystal-surface crystal-card">
+          <h2 class="t-subheading">03 // Implementation &amp; Execution</h2>
+          <ul class="case-highlights">
+            <li>Surfaced headline KPIs at a glance: 61.75M total donated across 5K donors with a 50.90 average engagement score.</li>
+            <li>Designed a ranked bar chart by state revealing top-performing regions (ME, NJ, TX) alongside lower-engagement territories.</li>
+            <li>Built a city-level scatter plot correlating total amount donated with engagement score, distinguishing the low-to-mid cluster from high-value outliers.</li>
+            <li>Paired a proportional state-and-event gift breakdown with a donor participation donut chart (64.2% event participants vs. 35.78% non-participants).</li>
+            <li>Implemented City and Yes/No EventParticipation slicers for real-time cross-filtering across every chart.</li>
+          </ul>
+        </section>
+
+        <section class="case-block crystal-surface crystal-card">
+          <h2 class="t-subheading">04 // Verified Outcome</h2>
+          <p class="t-lead">Interactive self-service Power BI dashboard tracking 61.75M in donations across 5K donors with verified cross-filtering.</p>
+        </section>
+      </div>
+
+      <div style="margin-top:2.5rem; display:flex; flex-wrap:wrap; justify-content:space-between; gap:1rem;">
+        <a class="btn-outline" href="../index.html#work">&#8592; Back to All Projects</a>
+        <a class="btn-primary" href="./chefbot-ai-recipe-recommendation.html">Next: ChefBot AI Recommendation Platform &#8594;</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+  <div class="container site-footer__inner crystal-surface">
+    <p>&copy; 2026 Ezhaar Shariff &mdash; BEYOND THE DATA</p>
+    <div class="site-footer__links">
+      <a href="../Resumeezhaar.pdf" download>Resume</a>
+      <a href="https://www.linkedin.com/in/ezhaarshariff/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://github.com/Ezhaar-Shariff" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="../llms.txt">llms.txt</a>
+      <a href="../markdown/profile.md">Markdown Bio</a>
+    </div>
+  </div>
+</footer>
+  <script type="module" src="../js/subpage.js"></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+[
+  {
+    "id": "exp-01",
+    "role": "Machine Learning Intern",
+    "organization": "Prinston Smart Engineer",
+    "location": "Bangalore, India",
+    "period": "April 2024 – May 2024",
+    "project": "Machine Learning Using Python — Diamond Price Prediction",
+    "certificateCode": "PSEML3083",
+    "certificateUrl": "https://drive.google.com/file/d/1JId55H8IQxt80An1jFqeA-XBBTHjWABy/view?usp=sharing",
+    "stack": ["Python", "NumPy", "Pandas", "scikit-learn"],
+    "summary": "Completed an applied machine learning internship focused on building, evaluating, and documenting a diamond price prediction pipeline from raw data preprocessing to validated regression output.",
+    "bullets": [
+      "Developed a diamond price prediction model using Python, Pandas, and scikit-learn Linear Regression, achieving 84% prediction accuracy.",
+      "Cleaned raw datasets using Pandas and NumPy, applying median imputation and categorical encoding to improve data quality.",
+      "Conducted Exploratory Data Analysis (EDA) on feature distributions, outliers, skewed distributions, correlations, and feature selection.",
+      "Evaluated model reliability using an 80:20 train-test split and regression metrics (MSE, R² score).",
+      "Documented the end-to-end data analytics workflow from preprocessing through evaluation for reproducibility and stakeholder reporting."
+    ]
+  }
+]

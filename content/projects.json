@@ -1,0 +1,118 @@
+[
+  {
+    "id": "01",
+    "slug": "customer-shopping-behavior-analysis",
+    "title": "Customer Shopping Behavior Analysis",
+    "shortTitle": "Customer Behaviour Analysis",
+    "category": "Data Analytics & Python",
+    "timeframe": "2026",
+    "stack": ["Python", "Pandas", "NumPy", "Matplotlib", "SQL", "Power BI"],
+    "summary": "Analyzed 3,900 customer transactions end-to-end using Python, SQL, and Power BI to uncover purchasing patterns, spending trends, customer segments, and actionable retention insights.",
+    "problemStatement": "Raw retail transaction logs contain missing values, inconsistent types, and duplicate entries that obscure which customer segments and product categories actually drive revenue and repeat engagement.",
+    "objective": "Clean and validate 3,900 transactional records, segment high-value vs. low-value customers, and present clear visual findings to support data-driven retention and merchandising decisions.",
+    "role": "Lead Data Analyst — responsible for data wrangling, statistical EDA, customer segmentation, visualization, and executive presentation.",
+    "highlights": [
+      "Cleaned, transformed, and validated 3,900 customer transaction records in Python and Pandas, resolving missing values, duplicates, and inconsistent data types.",
+      "Conducted exploratory data analysis across product categories, purchase frequencies, spending distributions, and seasonal attributes.",
+      "Segmented high-value and low-value customer cohorts through statistical summaries, grouping, and comparative aggregation.",
+      "Built visual reports and an executive presentation communicating actionable recommendations for customer engagement and retention."
+    ],
+    "verifiedOutcome": "Delivered a validated 3,900-transaction analytical workflow, structured segmentation report, and stakeholder presentation deck.",
+    "links": {
+      "github": "https://github.com/Ezhaar-Shariff/customer_behaviour_analysis",
+      "presentation": "https://github.com/Ezhaar-Shariff/customer_behaviour_analysis/blob/main/Customer_Shopping_Behavior_Analysis_PERFECT.pptx"
+    }
+  },
+  {
+    "id": "02",
+    "slug": "crm-donor-analytics-dashboard",
+    "title": "CRM Donor Analytics Dashboard",
+    "shortTitle": "CRM Donor Analytics — Power BI",
+    "category": "Business Intelligence & Power BI",
+    "timeframe": "May 2026 – Jun 2026",
+    "stack": ["Power BI", "Excel", "Power Query", "DAX", "Kaggle Dataset"],
+    "summary": "Built an interactive donor CRM intelligence dashboard in Power BI Desktop combining executive KPIs, state rankings, engagement-donation correlation, and dynamic cross-filtering.",
+    "problemStatement": "Non-profit and CRM teams need a unified, drillable view of donor contributions, regional concentration, and event participation impact rather than static spreadsheet exports.",
+    "objective": "Transform raw Kaggle CRM donor records via Excel and Power Query into a self-service Power BI dashboard highlighting top-performing regions and engagement drivers.",
+    "role": "BI Developer & Data Analyst — executed Power Query ETL, DAX KPI modeling, visual hierarchy design, and interactive slicer architecture.",
+    "highlights": [
+      "Surfaced headline KPIs at a glance: 61.75M total donated across 5K donors with a 50.90 average engagement score.",
+      "Designed a ranked bar chart by state revealing top-performing regions (ME, NJ, TX) alongside lower-engagement territories.",
+      "Built a city-level scatter plot correlating total amount donated with engagement score, distinguishing the low-to-mid cluster from high-value outliers.",
+      "Paired a proportional state-and-event gift breakdown with a donor participation donut chart (64.2% event participants vs. 35.78% non-participants).",
+      "Implemented City and Yes/No EventParticipation slicers for real-time cross-filtering across every chart."
+    ],
+    "verifiedOutcome": "Interactive self-service Power BI dashboard tracking 61.75M in donations across 5K donors with verified cross-filtering.",
+    "links": {
+      "github": "https://github.com/Ezhaar-Shariff/CRM-Donor-Analytics-Dashboard-Power-BI",
+      "presentation": "https://drive.google.com/file/d/1sVN2m7wOxbLXXTgD5We9kmXmbjAyl9cV/view?usp=sharing"
+    }
+  },
+  {
+    "id": "03",
+    "slug": "chefbot-ai-recipe-recommendation",
+    "title": "ChefBot AI — Intelligent Recipe Recommendation System",
+    "shortTitle": "ChefBot AI Recommendation Platform",
+    "category": "AI / ML & Full-Stack Web App",
+    "timeframe": "April 2026 – July 2026",
+    "stack": ["Python", "Flask", "MySQL", "Scikit-learn", "Pandas", "NumPy", "Jinja2", "Bootstrap 5", "JavaScript"],
+    "summary": "Full-stack AI recipe recommendation web platform matching recipes to available ingredients, dietary preferences, and allergy constraints using TF-IDF and Cosine Similarity.",
+    "problemStatement": "Home cooks frequently face food waste or safety risks when generic recipe search engines ignore partial ingredient availability, dietary rules, and strict allergen exclusions.",
+    "objective": "Build a personalized, allergy-aware recipe recommendation engine backed by a clean Flask + MySQL web application with user accounts and admin controls.",
+    "role": "Full-Stack & ML Engineer — architected the TF-IDF / Cosine Similarity scoring pipeline, MySQL schema, Flask backend, and frontend UI.",
+    "highlights": [
+      "Engineered an ingredient-overlap scoring algorithm combined with TF-IDF vectorization and Cosine Similarity via scikit-learn.",
+      "Implemented strict dietary preference filters (vegan, gluten-free, etc.) and automated allergy safety checks.",
+      "Developed a normalized MySQL relational schema and Python/Flask backend managing recipes, user profiles, ratings, and search history.",
+      "Built user authentication, an administrative management dashboard, and a responsive Jinja2 + Bootstrap 5 interface."
+    ],
+    "verifiedOutcome": "Deployed live project showcase and complete Flask + MySQL recommendation platform supporting personalized, allergy-safe matching.",
+    "links": {
+      "live": "https://ezhaar-shariff.github.io/Chefbot-AI/"
+    }
+  },
+  {
+    "id": "04",
+    "slug": "fashion-zone-ecommerce",
+    "title": "Fashion Zone E-Commerce",
+    "shortTitle": "Fashion Zone E-Commerce",
+    "category": "Full-Stack Web Development",
+    "timeframe": "May – June 2024",
+    "stack": ["HTML5", "CSS3", "Bootstrap", "JavaScript", "PHP", "MySQL"],
+    "summary": "Full-stack fashion e-commerce web application featuring a filterable product catalog, session-based authentication, shopping cart, checkout flow, and inventory admin panel.",
+    "problemStatement": "Small retail catalogs require reliable session state, clean category filtering, and synchronized inventory and order tracking without heavy framework overhead.",
+    "objective": "Design and build a maintainable PHP + MySQL e-commerce platform covering both the customer shopping flow and backend administrative operations.",
+    "role": "Full-Stack Developer — led system architecture, relational database design, PHP session handling, and responsive UI implementation.",
+    "highlights": [
+      "Architected a modular PHP server-side codebase paired with a normalized MySQL database for products, users, and orders.",
+      "Built responsive product browsing, category filtering, and shopping cart operations (add, remove, quantity update, checkout).",
+      "Implemented user registration, login, and PHP session management with server-side validation.",
+      "Created an admin dashboard to manage product catalog entries, stock inventory, and customer order statuses."
+    ],
+    "verifiedOutcome": "Complete functional full-stack e-commerce system covering storefront, cart, checkout, and admin inventory management.",
+    "links": {}
+  },
+  {
+    "id": "05",
+    "slug": "hotel-booking-management-system",
+    "title": "Hotel Booking Management System",
+    "shortTitle": "Hotel Booking Management System",
+    "category": "Full-Stack Web App",
+    "timeframe": "November 2024",
+    "stack": ["PHP", "MySQL", "HTML5", "CSS3"],
+    "summary": "Comprehensive hotel room reservation web application enabling guests to browse room availability and manage bookings alongside a full administrative control panel.",
+    "problemStatement": "Hospitality reservation workflows depend on accurate room availability checks, authenticated booking records, and clean CRUD operations across guests and rooms.",
+    "objective": "Build a reliable PHP and MySQL reservation platform handling guest self-service bookings and complete administrative oversight.",
+    "role": "Full-Stack Developer — designed normalized MySQL tables, PHP authentication sessions, reservation CRUD flows, and admin controls.",
+    "highlights": [
+      "Implemented room listings with real-time availability status and detailed room specifications.",
+      "Built secure guest registration and login using PHP sessions to protect booking operations.",
+      "Delivered full reservation lifecycle management: create, view, modify, and cancel bookings with server-side validation.",
+      "Developed an admin panel to manage room inventory, guest accounts, and reservation records backed by normalized MySQL schemas."
+    ],
+    "verifiedOutcome": "Completed full-stack reservation system verified alongside the PHP with MySQL Udemy certification project.",
+    "links": {
+      "certificate": "https://udemy-certificate.s3.amazonaws.com/image/UC-ca893c57-8e3e-4932-91dd-4f4c317537d6.jpg"
+    }
+  }
+]
